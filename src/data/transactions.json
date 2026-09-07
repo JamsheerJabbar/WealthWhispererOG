@@ -1,0 +1,2450 @@
+[
+  {
+    "id": "t0001",
+    "date": "2026-03-01",
+    "merchant": "Northwind Technologies — Salary",
+    "category": "Salary",
+    "type": "income",
+    "amount": 51775,
+    "essential": false
+  },
+  {
+    "id": "t0030",
+    "date": "2026-03-02",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 412,
+    "essential": true
+  },
+  {
+    "id": "t0039",
+    "date": "2026-03-02",
+    "merchant": "UrbanThreads",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 1619,
+    "essential": false
+  },
+  {
+    "id": "t0002",
+    "date": "2026-03-03",
+    "merchant": "Skyline Properties",
+    "category": "Rent",
+    "type": "expense",
+    "amount": 15849,
+    "essential": true
+  },
+  {
+    "id": "t0021",
+    "date": "2026-03-03",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 196,
+    "essential": false
+  },
+  {
+    "id": "t0023",
+    "date": "2026-03-03",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 228,
+    "essential": false
+  },
+  {
+    "id": "t0035",
+    "date": "2026-03-03",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 391,
+    "essential": true
+  },
+  {
+    "id": "t0036",
+    "date": "2026-03-03",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 302,
+    "essential": true
+  },
+  {
+    "id": "t0041",
+    "date": "2026-03-03",
+    "merchant": "Cineplex 8",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 383,
+    "essential": false
+  },
+  {
+    "id": "t0024",
+    "date": "2026-03-04",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 325,
+    "essential": false
+  },
+  {
+    "id": "t0003",
+    "date": "2026-03-05",
+    "merchant": "HomeLoan EMI — Meridian Bank",
+    "category": "Loans",
+    "type": "expense",
+    "amount": 5911,
+    "essential": true
+  },
+  {
+    "id": "t0018",
+    "date": "2026-03-05",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 292,
+    "essential": false
+  },
+  {
+    "id": "t0022",
+    "date": "2026-03-06",
+    "merchant": "Tandoor House",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 228,
+    "essential": false
+  },
+  {
+    "id": "t0004",
+    "date": "2026-03-07",
+    "merchant": "SecureLife Insurance",
+    "category": "Insurance",
+    "type": "expense",
+    "amount": 1797,
+    "essential": true
+  },
+  {
+    "id": "t0014",
+    "date": "2026-03-07",
+    "merchant": "FreshMart",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1580,
+    "essential": true
+  },
+  {
+    "id": "t0033",
+    "date": "2026-03-07",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 451,
+    "essential": true
+  },
+  {
+    "id": "t0026",
+    "date": "2026-03-08",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 374,
+    "essential": false
+  },
+  {
+    "id": "t0042",
+    "date": "2026-03-08",
+    "merchant": "GameZone",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 593,
+    "essential": false
+  },
+  {
+    "id": "t0045",
+    "date": "2026-03-08",
+    "merchant": "WellCare Pharmacy",
+    "category": "Health",
+    "type": "expense",
+    "amount": 565,
+    "essential": true
+  },
+  {
+    "id": "t0016",
+    "date": "2026-03-09",
+    "merchant": "GreenGrocer",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 853,
+    "essential": true
+  },
+  {
+    "id": "t0017",
+    "date": "2026-03-09",
+    "merchant": "GreenGrocer",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 877,
+    "essential": true
+  },
+  {
+    "id": "t0027",
+    "date": "2026-03-09",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 216,
+    "essential": false
+  },
+  {
+    "id": "t0029",
+    "date": "2026-03-09",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 480,
+    "essential": true
+  },
+  {
+    "id": "t0037",
+    "date": "2026-03-10",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 409,
+    "essential": true
+  },
+  {
+    "id": "t0038",
+    "date": "2026-03-10",
+    "merchant": "Zentra Online",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 2736,
+    "essential": false
+  },
+  {
+    "id": "t0005",
+    "date": "2026-03-11",
+    "merchant": "CityPower Utilities",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 1445,
+    "essential": true
+  },
+  {
+    "id": "t0006",
+    "date": "2026-03-12",
+    "merchant": "FibreNet Broadband",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 955,
+    "essential": true
+  },
+  {
+    "id": "t0044",
+    "date": "2026-03-13",
+    "merchant": "LabTest Plus",
+    "category": "Health",
+    "type": "expense",
+    "amount": 534,
+    "essential": true
+  },
+  {
+    "id": "t0007",
+    "date": "2026-03-14",
+    "merchant": "Streamly",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 499,
+    "essential": false
+  },
+  {
+    "id": "t0012",
+    "date": "2026-03-15",
+    "merchant": "FreshMart",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 938,
+    "essential": true
+  },
+  {
+    "id": "t0028",
+    "date": "2026-03-15",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 225,
+    "essential": false
+  },
+  {
+    "id": "t0008",
+    "date": "2026-03-16",
+    "merchant": "TuneBox Music",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 129,
+    "essential": false
+  },
+  {
+    "id": "t0015",
+    "date": "2026-03-16",
+    "merchant": "SuperSave",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1339,
+    "essential": true
+  },
+  {
+    "id": "t0009",
+    "date": "2026-03-18",
+    "merchant": "CloudDrive 200GB",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 210,
+    "essential": false
+  },
+  {
+    "id": "t0034",
+    "date": "2026-03-18",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 383,
+    "essential": true
+  },
+  {
+    "id": "t0031",
+    "date": "2026-03-20",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 410,
+    "essential": true
+  },
+  {
+    "id": "t0010",
+    "date": "2026-03-21",
+    "merchant": "FitPass Gym",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 1100,
+    "essential": false
+  },
+  {
+    "id": "t0013",
+    "date": "2026-03-23",
+    "merchant": "SuperSave",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 702,
+    "essential": true
+  },
+  {
+    "id": "t0032",
+    "date": "2026-03-23",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 343,
+    "essential": true
+  },
+  {
+    "id": "t0040",
+    "date": "2026-03-23",
+    "merchant": "UrbanThreads",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 1753,
+    "essential": false
+  },
+  {
+    "id": "t0011",
+    "date": "2026-03-24",
+    "merchant": "NewsDaily Digital",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 199,
+    "essential": false
+  },
+  {
+    "id": "t0025",
+    "date": "2026-03-24",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 263,
+    "essential": false
+  },
+  {
+    "id": "t0043",
+    "date": "2026-03-24",
+    "merchant": "BookWorld",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 336,
+    "essential": false
+  },
+  {
+    "id": "t0019",
+    "date": "2026-03-25",
+    "merchant": "Spice Route",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 304,
+    "essential": false
+  },
+  {
+    "id": "t0020",
+    "date": "2026-03-26",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 191,
+    "essential": false
+  },
+  {
+    "id": "t0046",
+    "date": "2026-04-01",
+    "merchant": "Northwind Technologies — Salary",
+    "category": "Salary",
+    "type": "income",
+    "amount": 51858,
+    "essential": false
+  },
+  {
+    "id": "t0075",
+    "date": "2026-04-01",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 428,
+    "essential": true
+  },
+  {
+    "id": "t0081",
+    "date": "2026-04-01",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 422,
+    "essential": true
+  },
+  {
+    "id": "t0062",
+    "date": "2026-04-02",
+    "merchant": "DailyBasket",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1162,
+    "essential": true
+  },
+  {
+    "id": "t0082",
+    "date": "2026-04-02",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 451,
+    "essential": true
+  },
+  {
+    "id": "t0048",
+    "date": "2026-04-03",
+    "merchant": "Skyline Properties",
+    "category": "Rent",
+    "type": "expense",
+    "amount": 16218,
+    "essential": true
+  },
+  {
+    "id": "t0066",
+    "date": "2026-04-03",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 256,
+    "essential": false
+  },
+  {
+    "id": "t0080",
+    "date": "2026-04-04",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 421,
+    "essential": true
+  },
+  {
+    "id": "t0088",
+    "date": "2026-04-04",
+    "merchant": "GameZone",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 588,
+    "essential": false
+  },
+  {
+    "id": "t0049",
+    "date": "2026-04-05",
+    "merchant": "HomeLoan EMI — Meridian Bank",
+    "category": "Loans",
+    "type": "expense",
+    "amount": 5906,
+    "essential": true
+  },
+  {
+    "id": "t0079",
+    "date": "2026-04-06",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 391,
+    "essential": true
+  },
+  {
+    "id": "t0050",
+    "date": "2026-04-07",
+    "merchant": "SecureLife Insurance",
+    "category": "Insurance",
+    "type": "expense",
+    "amount": 1821,
+    "essential": true
+  },
+  {
+    "id": "t0065",
+    "date": "2026-04-07",
+    "merchant": "Tandoor House",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 279,
+    "essential": false
+  },
+  {
+    "id": "t0076",
+    "date": "2026-04-07",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 281,
+    "essential": true
+  },
+  {
+    "id": "t0087",
+    "date": "2026-04-07",
+    "merchant": "Cineplex 8",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 692,
+    "essential": false
+  },
+  {
+    "id": "t0060",
+    "date": "2026-04-08",
+    "merchant": "SuperSave",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 764,
+    "essential": true
+  },
+  {
+    "id": "t0068",
+    "date": "2026-04-08",
+    "merchant": "Tandoor House",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 277,
+    "essential": false
+  },
+  {
+    "id": "t0086",
+    "date": "2026-04-08",
+    "merchant": "Zentra Online",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 1606,
+    "essential": false
+  },
+  {
+    "id": "t0070",
+    "date": "2026-04-10",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 363,
+    "essential": false
+  },
+  {
+    "id": "t0078",
+    "date": "2026-04-10",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 459,
+    "essential": true
+  },
+  {
+    "id": "t0085",
+    "date": "2026-04-10",
+    "merchant": "UrbanThreads",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 2177,
+    "essential": false
+  },
+  {
+    "id": "t0051",
+    "date": "2026-04-11",
+    "merchant": "CityPower Utilities",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 1440,
+    "essential": true
+  },
+  {
+    "id": "t0083",
+    "date": "2026-04-11",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 246,
+    "essential": true
+  },
+  {
+    "id": "t0052",
+    "date": "2026-04-12",
+    "merchant": "FibreNet Broadband",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 943,
+    "essential": true
+  },
+  {
+    "id": "t0067",
+    "date": "2026-04-13",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 216,
+    "essential": false
+  },
+  {
+    "id": "t0053",
+    "date": "2026-04-14",
+    "merchant": "Streamly",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 499,
+    "essential": false
+  },
+  {
+    "id": "t0058",
+    "date": "2026-04-14",
+    "merchant": "GreenGrocer",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 754,
+    "essential": true
+  },
+  {
+    "id": "t0077",
+    "date": "2026-04-14",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 417,
+    "essential": true
+  },
+  {
+    "id": "t0089",
+    "date": "2026-04-14",
+    "merchant": "Cineplex 8",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 538,
+    "essential": false
+  },
+  {
+    "id": "t0054",
+    "date": "2026-04-16",
+    "merchant": "TuneBox Music",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 129,
+    "essential": false
+  },
+  {
+    "id": "t0074",
+    "date": "2026-04-17",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 333,
+    "essential": false
+  },
+  {
+    "id": "t0055",
+    "date": "2026-04-18",
+    "merchant": "CloudDrive 200GB",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 210,
+    "essential": false
+  },
+  {
+    "id": "t0071",
+    "date": "2026-04-18",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 204,
+    "essential": false
+  },
+  {
+    "id": "t0072",
+    "date": "2026-04-19",
+    "merchant": "Spice Route",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 415,
+    "essential": false
+  },
+  {
+    "id": "t0084",
+    "date": "2026-04-20",
+    "merchant": "HomeNest",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 1537,
+    "essential": false
+  },
+  {
+    "id": "t0047",
+    "date": "2026-04-21",
+    "merchant": "Freelance — Aster Studio",
+    "category": "Freelance",
+    "type": "income",
+    "amount": 8613,
+    "essential": false
+  },
+  {
+    "id": "t0056",
+    "date": "2026-04-21",
+    "merchant": "FitPass Gym",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 1100,
+    "essential": false
+  },
+  {
+    "id": "t0057",
+    "date": "2026-04-24",
+    "merchant": "NewsDaily Digital",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 199,
+    "essential": false
+  },
+  {
+    "id": "t0063",
+    "date": "2026-04-24",
+    "merchant": "SuperSave",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 996,
+    "essential": true
+  },
+  {
+    "id": "t0073",
+    "date": "2026-04-24",
+    "merchant": "Cafe Aroma",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 388,
+    "essential": false
+  },
+  {
+    "id": "t0090",
+    "date": "2026-04-24",
+    "merchant": "Dr. Rao Clinic",
+    "category": "Health",
+    "type": "expense",
+    "amount": 567,
+    "essential": true
+  },
+  {
+    "id": "t0059",
+    "date": "2026-04-25",
+    "merchant": "DailyBasket",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 803,
+    "essential": true
+  },
+  {
+    "id": "t0069",
+    "date": "2026-04-25",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 272,
+    "essential": false
+  },
+  {
+    "id": "t0091",
+    "date": "2026-04-26",
+    "merchant": "WellCare Pharmacy",
+    "category": "Health",
+    "type": "expense",
+    "amount": 718,
+    "essential": true
+  },
+  {
+    "id": "t0061",
+    "date": "2026-04-27",
+    "merchant": "SuperSave",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1262,
+    "essential": true
+  },
+  {
+    "id": "t0064",
+    "date": "2026-04-27",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 274,
+    "essential": false
+  },
+  {
+    "id": "t0092",
+    "date": "2026-05-01",
+    "merchant": "Northwind Technologies — Salary",
+    "category": "Salary",
+    "type": "income",
+    "amount": 52423,
+    "essential": false
+  },
+  {
+    "id": "t0110",
+    "date": "2026-05-01",
+    "merchant": "Spice Route",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 284,
+    "essential": false
+  },
+  {
+    "id": "t0117",
+    "date": "2026-05-01",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 324,
+    "essential": false
+  },
+  {
+    "id": "t0116",
+    "date": "2026-05-02",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 346,
+    "essential": false
+  },
+  {
+    "id": "t0129",
+    "date": "2026-05-02",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 310,
+    "essential": true
+  },
+  {
+    "id": "t0094",
+    "date": "2026-05-03",
+    "merchant": "Skyline Properties",
+    "category": "Rent",
+    "type": "expense",
+    "amount": 16266,
+    "essential": true
+  },
+  {
+    "id": "t0107",
+    "date": "2026-05-03",
+    "merchant": "DailyBasket",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1392,
+    "essential": true
+  },
+  {
+    "id": "t0115",
+    "date": "2026-05-04",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 317,
+    "essential": false
+  },
+  {
+    "id": "t0095",
+    "date": "2026-05-05",
+    "merchant": "HomeLoan EMI — Meridian Bank",
+    "category": "Loans",
+    "type": "expense",
+    "amount": 6051,
+    "essential": true
+  },
+  {
+    "id": "t0122",
+    "date": "2026-05-05",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 272,
+    "essential": true
+  },
+  {
+    "id": "t0109",
+    "date": "2026-05-06",
+    "merchant": "FreshMart",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1424,
+    "essential": true
+  },
+  {
+    "id": "t0125",
+    "date": "2026-05-06",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 288,
+    "essential": true
+  },
+  {
+    "id": "t0096",
+    "date": "2026-05-07",
+    "merchant": "SecureLife Insurance",
+    "category": "Insurance",
+    "type": "expense",
+    "amount": 1779,
+    "essential": true
+  },
+  {
+    "id": "t0137",
+    "date": "2026-05-07",
+    "merchant": "WellCare Pharmacy",
+    "category": "Health",
+    "type": "expense",
+    "amount": 568,
+    "essential": true
+  },
+  {
+    "id": "t0121",
+    "date": "2026-05-08",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 325,
+    "essential": true
+  },
+  {
+    "id": "t0130",
+    "date": "2026-05-08",
+    "merchant": "UrbanThreads",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 2126,
+    "essential": false
+  },
+  {
+    "id": "t0124",
+    "date": "2026-05-09",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 526,
+    "essential": true
+  },
+  {
+    "id": "t0108",
+    "date": "2026-05-10",
+    "merchant": "SuperSave",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 788,
+    "essential": true
+  },
+  {
+    "id": "t0120",
+    "date": "2026-05-10",
+    "merchant": "Cafe Aroma",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 415,
+    "essential": false
+  },
+  {
+    "id": "t0127",
+    "date": "2026-05-10",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 314,
+    "essential": true
+  },
+  {
+    "id": "t0097",
+    "date": "2026-05-11",
+    "merchant": "CityPower Utilities",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 1443,
+    "essential": true
+  },
+  {
+    "id": "t0119",
+    "date": "2026-05-11",
+    "merchant": "Spice Route",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 396,
+    "essential": false
+  },
+  {
+    "id": "t0136",
+    "date": "2026-05-11",
+    "merchant": "WellCare Pharmacy",
+    "category": "Health",
+    "type": "expense",
+    "amount": 775,
+    "essential": true
+  },
+  {
+    "id": "t0098",
+    "date": "2026-05-12",
+    "merchant": "FibreNet Broadband",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 940,
+    "essential": true
+  },
+  {
+    "id": "t0099",
+    "date": "2026-05-14",
+    "merchant": "Streamly",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 499,
+    "essential": false
+  },
+  {
+    "id": "t0131",
+    "date": "2026-05-14",
+    "merchant": "Zentra Online",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 1820,
+    "essential": false
+  },
+  {
+    "id": "t0134",
+    "date": "2026-05-14",
+    "merchant": "GameZone",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 539,
+    "essential": false
+  },
+  {
+    "id": "t0111",
+    "date": "2026-05-15",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 210,
+    "essential": false
+  },
+  {
+    "id": "t0100",
+    "date": "2026-05-16",
+    "merchant": "TuneBox Music",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 129,
+    "essential": false
+  },
+  {
+    "id": "t0118",
+    "date": "2026-05-17",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 243,
+    "essential": false
+  },
+  {
+    "id": "t0101",
+    "date": "2026-05-18",
+    "merchant": "CloudDrive 200GB",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 210,
+    "essential": false
+  },
+  {
+    "id": "t0105",
+    "date": "2026-05-19",
+    "merchant": "FreshMart",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1198,
+    "essential": true
+  },
+  {
+    "id": "t0135",
+    "date": "2026-05-19",
+    "merchant": "Cineplex 8",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 321,
+    "essential": false
+  },
+  {
+    "id": "t0102",
+    "date": "2026-05-21",
+    "merchant": "FitPass Gym",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 1100,
+    "essential": false
+  },
+  {
+    "id": "t0123",
+    "date": "2026-05-21",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 313,
+    "essential": true
+  },
+  {
+    "id": "t0132",
+    "date": "2026-05-21",
+    "merchant": "Zentra Online",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 2070,
+    "essential": false
+  },
+  {
+    "id": "t0133",
+    "date": "2026-05-21",
+    "merchant": "BookWorld",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 611,
+    "essential": false
+  },
+  {
+    "id": "t0128",
+    "date": "2026-05-22",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 341,
+    "essential": true
+  },
+  {
+    "id": "t0093",
+    "date": "2026-05-23",
+    "merchant": "Freelance — Aster Studio",
+    "category": "Freelance",
+    "type": "income",
+    "amount": 9733,
+    "essential": false
+  },
+  {
+    "id": "t0106",
+    "date": "2026-05-23",
+    "merchant": "GreenGrocer",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1351,
+    "essential": true
+  },
+  {
+    "id": "t0112",
+    "date": "2026-05-23",
+    "merchant": "Cafe Aroma",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 406,
+    "essential": false
+  },
+  {
+    "id": "t0103",
+    "date": "2026-05-24",
+    "merchant": "NewsDaily Digital",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 199,
+    "essential": false
+  },
+  {
+    "id": "t0126",
+    "date": "2026-05-24",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 235,
+    "essential": true
+  },
+  {
+    "id": "t0113",
+    "date": "2026-05-25",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 320,
+    "essential": false
+  },
+  {
+    "id": "t0104",
+    "date": "2026-05-26",
+    "merchant": "DailyBasket",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 795,
+    "essential": true
+  },
+  {
+    "id": "t0114",
+    "date": "2026-05-27",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 256,
+    "essential": false
+  },
+  {
+    "id": "t0138",
+    "date": "2026-06-01",
+    "merchant": "Northwind Technologies — Salary",
+    "category": "Salary",
+    "type": "income",
+    "amount": 51853,
+    "essential": false
+  },
+  {
+    "id": "t0168",
+    "date": "2026-06-02",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 262,
+    "essential": true
+  },
+  {
+    "id": "t0139",
+    "date": "2026-06-03",
+    "merchant": "Skyline Properties",
+    "category": "Rent",
+    "type": "expense",
+    "amount": 15931,
+    "essential": true
+  },
+  {
+    "id": "t0153",
+    "date": "2026-06-03",
+    "merchant": "FreshMart",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1286,
+    "essential": true
+  },
+  {
+    "id": "t0156",
+    "date": "2026-06-03",
+    "merchant": "Spice Route",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 366,
+    "essential": false
+  },
+  {
+    "id": "t0157",
+    "date": "2026-06-03",
+    "merchant": "Tandoor House",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 188,
+    "essential": false
+  },
+  {
+    "id": "t0166",
+    "date": "2026-06-03",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 332,
+    "essential": true
+  },
+  {
+    "id": "t0169",
+    "date": "2026-06-04",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 334,
+    "essential": true
+  },
+  {
+    "id": "t0140",
+    "date": "2026-06-05",
+    "merchant": "HomeLoan EMI — Meridian Bank",
+    "category": "Loans",
+    "type": "expense",
+    "amount": 6092,
+    "essential": true
+  },
+  {
+    "id": "t0141",
+    "date": "2026-06-07",
+    "merchant": "SecureLife Insurance",
+    "category": "Insurance",
+    "type": "expense",
+    "amount": 1792,
+    "essential": true
+  },
+  {
+    "id": "t0170",
+    "date": "2026-06-07",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 300,
+    "essential": true
+  },
+  {
+    "id": "t0182",
+    "date": "2026-06-07",
+    "merchant": "LabTest Plus",
+    "category": "Health",
+    "type": "expense",
+    "amount": 821,
+    "essential": true
+  },
+  {
+    "id": "t0167",
+    "date": "2026-06-09",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 249,
+    "essential": true
+  },
+  {
+    "id": "t0180",
+    "date": "2026-06-10",
+    "merchant": "GameZone",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 373,
+    "essential": false
+  },
+  {
+    "id": "t0142",
+    "date": "2026-06-11",
+    "merchant": "CityPower Utilities",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 1475,
+    "essential": true
+  },
+  {
+    "id": "t0160",
+    "date": "2026-06-11",
+    "merchant": "Spice Route",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 411,
+    "essential": false
+  },
+  {
+    "id": "t0143",
+    "date": "2026-06-12",
+    "merchant": "FibreNet Broadband",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 962,
+    "essential": true
+  },
+  {
+    "id": "t0155",
+    "date": "2026-06-12",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 417,
+    "essential": false
+  },
+  {
+    "id": "t0174",
+    "date": "2026-06-12",
+    "merchant": "Metro Card Topup",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 512,
+    "essential": true
+  },
+  {
+    "id": "t0178",
+    "date": "2026-06-12",
+    "merchant": "Cineplex 8",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 456,
+    "essential": false
+  },
+  {
+    "id": "t0149",
+    "date": "2026-06-13",
+    "merchant": "FreshMart",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1494,
+    "essential": true
+  },
+  {
+    "id": "t0151",
+    "date": "2026-06-13",
+    "merchant": "SuperSave",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1208,
+    "essential": true
+  },
+  {
+    "id": "t0144",
+    "date": "2026-06-14",
+    "merchant": "Streamly",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 499,
+    "essential": false
+  },
+  {
+    "id": "t0164",
+    "date": "2026-06-15",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 279,
+    "essential": false
+  },
+  {
+    "id": "t0145",
+    "date": "2026-06-16",
+    "merchant": "TuneBox Music",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 129,
+    "essential": false
+  },
+  {
+    "id": "t0181",
+    "date": "2026-06-17",
+    "merchant": "Dr. Rao Clinic",
+    "category": "Health",
+    "type": "expense",
+    "amount": 408,
+    "essential": true
+  },
+  {
+    "id": "t0146",
+    "date": "2026-06-18",
+    "merchant": "CloudDrive 200GB",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 210,
+    "essential": false
+  },
+  {
+    "id": "t0154",
+    "date": "2026-06-18",
+    "merchant": "GreenGrocer",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1461,
+    "essential": true
+  },
+  {
+    "id": "t0158",
+    "date": "2026-06-19",
+    "merchant": "Spice Route",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 333,
+    "essential": false
+  },
+  {
+    "id": "t0152",
+    "date": "2026-06-20",
+    "merchant": "GreenGrocer",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1219,
+    "essential": true
+  },
+  {
+    "id": "t0162",
+    "date": "2026-06-20",
+    "merchant": "Cafe Aroma",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 236,
+    "essential": false
+  },
+  {
+    "id": "t0172",
+    "date": "2026-06-20",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 504,
+    "essential": true
+  },
+  {
+    "id": "t0147",
+    "date": "2026-06-21",
+    "merchant": "FitPass Gym",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 1100,
+    "essential": false
+  },
+  {
+    "id": "t0165",
+    "date": "2026-06-21",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 389,
+    "essential": false
+  },
+  {
+    "id": "t0171",
+    "date": "2026-06-21",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 396,
+    "essential": true
+  },
+  {
+    "id": "t0173",
+    "date": "2026-06-21",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 285,
+    "essential": true
+  },
+  {
+    "id": "t0177",
+    "date": "2026-06-22",
+    "merchant": "UrbanThreads",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 2228,
+    "essential": false
+  },
+  {
+    "id": "t0176",
+    "date": "2026-06-23",
+    "merchant": "GadgetHub",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 2676,
+    "essential": false
+  },
+  {
+    "id": "t0148",
+    "date": "2026-06-24",
+    "merchant": "NewsDaily Digital",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 199,
+    "essential": false
+  },
+  {
+    "id": "t0161",
+    "date": "2026-06-24",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 281,
+    "essential": false
+  },
+  {
+    "id": "t0179",
+    "date": "2026-06-24",
+    "merchant": "GameZone",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 639,
+    "essential": false
+  },
+  {
+    "id": "t0150",
+    "date": "2026-06-25",
+    "merchant": "FreshMart",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1016,
+    "essential": true
+  },
+  {
+    "id": "t0159",
+    "date": "2026-06-26",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 329,
+    "essential": false
+  },
+  {
+    "id": "t0163",
+    "date": "2026-06-27",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 235,
+    "essential": false
+  },
+  {
+    "id": "t0175",
+    "date": "2026-06-27",
+    "merchant": "HomeNest",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 2827,
+    "essential": false
+  },
+  {
+    "id": "t0183",
+    "date": "2026-07-01",
+    "merchant": "Northwind Technologies — Salary",
+    "category": "Salary",
+    "type": "income",
+    "amount": 51946,
+    "essential": false
+  },
+  {
+    "id": "t0210",
+    "date": "2026-07-01",
+    "merchant": "Spice Route",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 244,
+    "essential": false
+  },
+  {
+    "id": "t0217",
+    "date": "2026-07-01",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 494,
+    "essential": true
+  },
+  {
+    "id": "t0184",
+    "date": "2026-07-03",
+    "merchant": "Skyline Properties",
+    "category": "Rent",
+    "type": "expense",
+    "amount": 16217,
+    "essential": true
+  },
+  {
+    "id": "t0201",
+    "date": "2026-07-03",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 271,
+    "essential": false
+  },
+  {
+    "id": "t0213",
+    "date": "2026-07-03",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 294,
+    "essential": true
+  },
+  {
+    "id": "t0218",
+    "date": "2026-07-03",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 368,
+    "essential": true
+  },
+  {
+    "id": "t0185",
+    "date": "2026-07-05",
+    "merchant": "HomeLoan EMI — Meridian Bank",
+    "category": "Loans",
+    "type": "expense",
+    "amount": 6064,
+    "essential": true
+  },
+  {
+    "id": "t0202",
+    "date": "2026-07-05",
+    "merchant": "Cafe Aroma",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 185,
+    "essential": false
+  },
+  {
+    "id": "t0216",
+    "date": "2026-07-05",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 309,
+    "essential": true
+  },
+  {
+    "id": "t0195",
+    "date": "2026-07-06",
+    "merchant": "GreenGrocer",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1049,
+    "essential": true
+  },
+  {
+    "id": "t0208",
+    "date": "2026-07-06",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 382,
+    "essential": false
+  },
+  {
+    "id": "t0186",
+    "date": "2026-07-07",
+    "merchant": "SecureLife Insurance",
+    "category": "Insurance",
+    "type": "expense",
+    "amount": 1805,
+    "essential": true
+  },
+  {
+    "id": "t0223",
+    "date": "2026-07-07",
+    "merchant": "GameZone",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 527,
+    "essential": false
+  },
+  {
+    "id": "t0196",
+    "date": "2026-07-08",
+    "merchant": "GreenGrocer",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1545,
+    "essential": true
+  },
+  {
+    "id": "t0207",
+    "date": "2026-07-08",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 343,
+    "essential": false
+  },
+  {
+    "id": "t0225",
+    "date": "2026-07-08",
+    "merchant": "GameZone",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 312,
+    "essential": false
+  },
+  {
+    "id": "t0211",
+    "date": "2026-07-09",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 276,
+    "essential": true
+  },
+  {
+    "id": "t0199",
+    "date": "2026-07-10",
+    "merchant": "SuperSave",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1140,
+    "essential": true
+  },
+  {
+    "id": "t0187",
+    "date": "2026-07-11",
+    "merchant": "CityPower Utilities",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 1422,
+    "essential": true
+  },
+  {
+    "id": "t0214",
+    "date": "2026-07-11",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 242,
+    "essential": true
+  },
+  {
+    "id": "t0188",
+    "date": "2026-07-12",
+    "merchant": "FibreNet Broadband",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 952,
+    "essential": true
+  },
+  {
+    "id": "t0197",
+    "date": "2026-07-12",
+    "merchant": "FreshMart",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 933,
+    "essential": true
+  },
+  {
+    "id": "t0200",
+    "date": "2026-07-12",
+    "merchant": "Cafe Aroma",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 268,
+    "essential": false
+  },
+  {
+    "id": "t0198",
+    "date": "2026-07-13",
+    "merchant": "FreshMart",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 777,
+    "essential": true
+  },
+  {
+    "id": "t0219",
+    "date": "2026-07-13",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 510,
+    "essential": true
+  },
+  {
+    "id": "t0189",
+    "date": "2026-07-14",
+    "merchant": "Streamly",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 499,
+    "essential": false
+  },
+  {
+    "id": "t0224",
+    "date": "2026-07-14",
+    "merchant": "BookWorld",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 339,
+    "essential": false
+  },
+  {
+    "id": "t0194",
+    "date": "2026-07-15",
+    "merchant": "FreshMart",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 678,
+    "essential": true
+  },
+  {
+    "id": "t0203",
+    "date": "2026-07-15",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 310,
+    "essential": false
+  },
+  {
+    "id": "t0222",
+    "date": "2026-07-15",
+    "merchant": "HomeNest",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 2822,
+    "essential": false
+  },
+  {
+    "id": "t0190",
+    "date": "2026-07-16",
+    "merchant": "TuneBox Music",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 129,
+    "essential": false
+  },
+  {
+    "id": "t0220",
+    "date": "2026-07-16",
+    "merchant": "Zentra Online",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 1628,
+    "essential": false
+  },
+  {
+    "id": "t0206",
+    "date": "2026-07-17",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 239,
+    "essential": false
+  },
+  {
+    "id": "t0226",
+    "date": "2026-07-17",
+    "merchant": "LabTest Plus",
+    "category": "Health",
+    "type": "expense",
+    "amount": 660,
+    "essential": true
+  },
+  {
+    "id": "t0191",
+    "date": "2026-07-18",
+    "merchant": "CloudDrive 200GB",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 210,
+    "essential": false
+  },
+  {
+    "id": "t0209",
+    "date": "2026-07-18",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 212,
+    "essential": false
+  },
+  {
+    "id": "t0221",
+    "date": "2026-07-18",
+    "merchant": "UrbanThreads",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 2854,
+    "essential": false
+  },
+  {
+    "id": "t0192",
+    "date": "2026-07-21",
+    "merchant": "FitPass Gym",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 1100,
+    "essential": false
+  },
+  {
+    "id": "t0215",
+    "date": "2026-07-23",
+    "merchant": "ParkEasy",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 528,
+    "essential": true
+  },
+  {
+    "id": "t0193",
+    "date": "2026-07-24",
+    "merchant": "NewsDaily Digital",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 199,
+    "essential": false
+  },
+  {
+    "id": "t0212",
+    "date": "2026-07-24",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 275,
+    "essential": true
+  },
+  {
+    "id": "t0227",
+    "date": "2026-07-24",
+    "merchant": "LabTest Plus",
+    "category": "Health",
+    "type": "expense",
+    "amount": 721,
+    "essential": true
+  },
+  {
+    "id": "t0204",
+    "date": "2026-07-27",
+    "merchant": "Tandoor House",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 311,
+    "essential": false
+  },
+  {
+    "id": "t0205",
+    "date": "2026-07-27",
+    "merchant": "Tandoor House",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 238,
+    "essential": false
+  },
+  {
+    "id": "t0228",
+    "date": "2026-08-01",
+    "merchant": "Northwind Technologies — Salary",
+    "category": "Salary",
+    "type": "income",
+    "amount": 51536,
+    "essential": false
+  },
+  {
+    "id": "t0258",
+    "date": "2026-08-01",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 313,
+    "essential": true
+  },
+  {
+    "id": "t0263",
+    "date": "2026-08-01",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 334,
+    "essential": true
+  },
+  {
+    "id": "t0229",
+    "date": "2026-08-03",
+    "merchant": "Skyline Properties",
+    "category": "Rent",
+    "type": "expense",
+    "amount": 16285,
+    "essential": true
+  },
+  {
+    "id": "t0265",
+    "date": "2026-08-04",
+    "merchant": "GadgetHub",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 1576,
+    "essential": false
+  },
+  {
+    "id": "t0230",
+    "date": "2026-08-05",
+    "merchant": "HomeLoan EMI — Meridian Bank",
+    "category": "Loans",
+    "type": "expense",
+    "amount": 5938,
+    "essential": true
+  },
+  {
+    "id": "t0249",
+    "date": "2026-08-05",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 209,
+    "essential": false
+  },
+  {
+    "id": "t0268",
+    "date": "2026-08-05",
+    "merchant": "Cineplex 8",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 326,
+    "essential": false
+  },
+  {
+    "id": "t0243",
+    "date": "2026-08-06",
+    "merchant": "SuperSave",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1557,
+    "essential": true
+  },
+  {
+    "id": "t0231",
+    "date": "2026-08-07",
+    "merchant": "SecureLife Insurance",
+    "category": "Insurance",
+    "type": "expense",
+    "amount": 1813,
+    "essential": true
+  },
+  {
+    "id": "t0266",
+    "date": "2026-08-08",
+    "merchant": "UrbanThreads",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 2128,
+    "essential": false
+  },
+  {
+    "id": "t0264",
+    "date": "2026-08-09",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 389,
+    "essential": true
+  },
+  {
+    "id": "t0260",
+    "date": "2026-08-10",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 449,
+    "essential": true
+  },
+  {
+    "id": "t0267",
+    "date": "2026-08-10",
+    "merchant": "Zentra Online",
+    "category": "Shopping",
+    "type": "expense",
+    "amount": 1838,
+    "essential": false
+  },
+  {
+    "id": "t0232",
+    "date": "2026-08-11",
+    "merchant": "CityPower Utilities",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 1428,
+    "essential": true
+  },
+  {
+    "id": "t0247",
+    "date": "2026-08-11",
+    "merchant": "Tandoor House",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 344,
+    "essential": false
+  },
+  {
+    "id": "t0233",
+    "date": "2026-08-12",
+    "merchant": "FibreNet Broadband",
+    "category": "Utilities",
+    "type": "expense",
+    "amount": 958,
+    "essential": true
+  },
+  {
+    "id": "t0245",
+    "date": "2026-08-12",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 305,
+    "essential": false
+  },
+  {
+    "id": "t0234",
+    "date": "2026-08-14",
+    "merchant": "Streamly",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 499,
+    "essential": false
+  },
+  {
+    "id": "t0244",
+    "date": "2026-08-14",
+    "merchant": "FreshMart",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 714,
+    "essential": true
+  },
+  {
+    "id": "t0246",
+    "date": "2026-08-14",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 190,
+    "essential": false
+  },
+  {
+    "id": "t0259",
+    "date": "2026-08-14",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 271,
+    "essential": true
+  },
+  {
+    "id": "t0241",
+    "date": "2026-08-15",
+    "merchant": "GreenGrocer",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 838,
+    "essential": true
+  },
+  {
+    "id": "t0242",
+    "date": "2026-08-15",
+    "merchant": "GreenGrocer",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1409,
+    "essential": true
+  },
+  {
+    "id": "t0252",
+    "date": "2026-08-15",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 384,
+    "essential": false
+  },
+  {
+    "id": "t0235",
+    "date": "2026-08-16",
+    "merchant": "TuneBox Music",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 129,
+    "essential": false
+  },
+  {
+    "id": "t0255",
+    "date": "2026-08-16",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 247,
+    "essential": false
+  },
+  {
+    "id": "t0254",
+    "date": "2026-08-17",
+    "merchant": "Cafe Aroma",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 269,
+    "essential": false
+  },
+  {
+    "id": "t0261",
+    "date": "2026-08-17",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 508,
+    "essential": true
+  },
+  {
+    "id": "t0236",
+    "date": "2026-08-18",
+    "merchant": "CloudDrive 200GB",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 210,
+    "essential": false
+  },
+  {
+    "id": "t0262",
+    "date": "2026-08-18",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 522,
+    "essential": true
+  },
+  {
+    "id": "t0239",
+    "date": "2026-08-19",
+    "merchant": "GreenGrocer",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 818,
+    "essential": true
+  },
+  {
+    "id": "t0248",
+    "date": "2026-08-19",
+    "merchant": "The Noodle Bar",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 292,
+    "essential": false
+  },
+  {
+    "id": "t0250",
+    "date": "2026-08-19",
+    "merchant": "Burger Yard",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 261,
+    "essential": false
+  },
+  {
+    "id": "t0251",
+    "date": "2026-08-20",
+    "merchant": "Cafe Aroma",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 312,
+    "essential": false
+  },
+  {
+    "id": "t0270",
+    "date": "2026-08-20",
+    "merchant": "GameZone",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 423,
+    "essential": false
+  },
+  {
+    "id": "t0272",
+    "date": "2026-08-20",
+    "merchant": "Dr. Rao Clinic",
+    "category": "Health",
+    "type": "expense",
+    "amount": 523,
+    "essential": true
+  },
+  {
+    "id": "t0237",
+    "date": "2026-08-21",
+    "merchant": "FitPass Gym",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 1100,
+    "essential": false
+  },
+  {
+    "id": "t0240",
+    "date": "2026-08-21",
+    "merchant": "DailyBasket",
+    "category": "Groceries",
+    "type": "expense",
+    "amount": 1560,
+    "essential": true
+  },
+  {
+    "id": "t0253",
+    "date": "2026-08-22",
+    "merchant": "Sushi Counter",
+    "category": "Dining",
+    "type": "expense",
+    "amount": 343,
+    "essential": false
+  },
+  {
+    "id": "t0271",
+    "date": "2026-08-23",
+    "merchant": "Dr. Rao Clinic",
+    "category": "Health",
+    "type": "expense",
+    "amount": 563,
+    "essential": true
+  },
+  {
+    "id": "t0238",
+    "date": "2026-08-24",
+    "merchant": "NewsDaily Digital",
+    "category": "Subscriptions",
+    "type": "expense",
+    "amount": 199,
+    "essential": false
+  },
+  {
+    "id": "t0257",
+    "date": "2026-08-26",
+    "merchant": "FuelStop",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 276,
+    "essential": true
+  },
+  {
+    "id": "t0256",
+    "date": "2026-08-27",
+    "merchant": "QuickCab",
+    "category": "Transport",
+    "type": "expense",
+    "amount": 319,
+    "essential": true
+  },
+  {
+    "id": "t0269",
+    "date": "2026-08-27",
+    "merchant": "Cineplex 8",
+    "category": "Entertainment",
+    "type": "expense",
+    "amount": 560,
+    "essential": false
+  }
+]

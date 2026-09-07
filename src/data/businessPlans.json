@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "description": "Mock business-investment tiers for the feasibility agent's vendor search. Synthetic data — illustrative capital requirements, not real business valuations.",
+    "currency": "INR",
+    "scale": "1 (smallest/cheapest) to 3 (largest/most expensive) — used by the agent to step down to a smaller-scale plan"
+  },
+  "businessPlans": [
+    { "id": "biz-01", "category": "Home-based / online business", "scale": 1, "capitalRequired": 300000 },
+    { "id": "biz-02", "category": "Small retail / kirana store", "scale": 1, "capitalRequired": 500000 },
+    { "id": "biz-03", "category": "Quick-service food franchise", "scale": 2, "capitalRequired": 2500000 },
+    { "id": "biz-04", "category": "Cafe / restaurant", "scale": 2, "capitalRequired": 3500000 },
+    { "id": "biz-05", "category": "Retail showroom / mid-size store", "scale": 2, "capitalRequired": 4000000 },
+    { "id": "biz-06", "category": "Tech startup, seed stage", "scale": 3, "capitalRequired": 10000000 },
+    { "id": "biz-07", "category": "Small-scale manufacturing unit", "scale": 3, "capitalRequired": 15000000 },
+    { "id": "biz-08", "category": "Established franchise, large format retail/F&B", "scale": 3, "capitalRequired": 20000000 }
+  ]
+}

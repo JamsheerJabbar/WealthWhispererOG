@@ -1,0 +1,98 @@
+{
+  "source": "MCP · aggregator-demo",
+  "asOf": "2026-08-31",
+  "accounts": ["Meridian Demat", "Northwind Folio"],
+  "positions": [
+    {
+      "id": "h-01",
+      "name": "Cobalt Mid-Cap Opportunities",
+      "assetClass": "Equity",
+      "category": "Mid-cap",
+      "units": 412.6,
+      "nav": 214.8,
+      "value": 88626,
+      "investedValue": 71000,
+      "riskGrade": "High",
+      "expenseRatio": 0.88,
+      "startedOn": "2023-04-12"
+    },
+    {
+      "id": "h-02",
+      "name": "Harbor Small-Cap Discovery",
+      "assetClass": "Equity",
+      "category": "Small-cap",
+      "units": 508.1,
+      "nav": 142.3,
+      "value": 72303,
+      "investedValue": 54000,
+      "riskGrade": "Very High",
+      "expenseRatio": 1.04,
+      "startedOn": "2023-09-01"
+    },
+    {
+      "id": "h-03",
+      "name": "Aster Flexi-Cap Fund",
+      "assetClass": "Equity",
+      "category": "Flexi-cap",
+      "units": 296.4,
+      "nav": 188.6,
+      "value": 55901,
+      "investedValue": 46500,
+      "riskGrade": "Moderately High",
+      "expenseRatio": 0.61,
+      "startedOn": "2022-11-20"
+    },
+    {
+      "id": "h-04",
+      "name": "Orbit Global Equity FoF",
+      "assetClass": "Equity",
+      "category": "International",
+      "units": 181.2,
+      "nav": 137.4,
+      "value": 24897,
+      "investedValue": 22000,
+      "riskGrade": "High",
+      "expenseRatio": 1.18,
+      "startedOn": "2024-02-14"
+    },
+    {
+      "id": "h-05",
+      "name": "Northwind Nifty 50 Index Fund",
+      "assetClass": "Equity",
+      "category": "Index",
+      "units": 92.8,
+      "nav": 231.5,
+      "value": 21483,
+      "investedValue": 19000,
+      "riskGrade": "Moderate",
+      "expenseRatio": 0.18,
+      "startedOn": "2024-06-03"
+    },
+    {
+      "id": "h-06",
+      "name": "Aurum Gold ETF",
+      "assetClass": "Gold",
+      "category": "Gold ETF",
+      "units": 340.0,
+      "nav": 78.9,
+      "value": 26826,
+      "investedValue": 23500,
+      "riskGrade": "Moderate",
+      "expenseRatio": 0.35,
+      "startedOn": "2023-01-18"
+    },
+    {
+      "id": "h-07",
+      "name": "Tidewater Liquid Fund",
+      "assetClass": "Cash",
+      "category": "Liquid",
+      "units": 12.4,
+      "nav": 1204.6,
+      "value": 14937,
+      "investedValue": 14500,
+      "riskGrade": "Low",
+      "expenseRatio": 0.16,
+      "startedOn": "2025-07-09"
+    }
+  ]
+}

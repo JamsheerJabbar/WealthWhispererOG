@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "description": "Sample individual-stock universe, mirroring funds.json but for direct equity holdings. Synthetic data — prices/ratios are illustrative, not live quotes.",
+    "currency": "INR",
+    "historyUnit": "calendar-year total return %, most recent last",
+    "historyYears": [2021, 2022, 2023, 2024, 2025],
+    "marketCapApplicability": "marketCap bands are large (>₹1 lakh Cr), mid (₹20k-1 lakh Cr), small (<₹20k Cr)"
+  },
+  "stocks": [
+    { "id": "eq-tcs", "symbol": "TCS", "name": "Tata Consultancy Services", "sector": "IT Services", "exchange": "NSE", "marketCap": "large", "riskAppetite": "conservative", "minHorizonYears": 3, "currentPrice": 3850, "peRatio": 28.4, "dividendYield": 1.6, "beta": 0.72, "history": [22.5, -8.1, 15.4, 12.8, 9.2] },
+    { "id": "eq-infy", "symbol": "INFY", "name": "Infosys", "sector": "IT Services", "exchange": "NSE", "marketCap": "large", "riskAppetite": "conservative", "minHorizonYears": 3, "currentPrice": 1620, "peRatio": 25.1, "dividendYield": 2.1, "beta": 0.78, "history": [18.9, -12.4, 20.1, 14.5, 7.8] },
+    { "id": "eq-reliance", "symbol": "RELIANCE", "name": "Reliance Industries", "sector": "Energy & Conglomerate", "exchange": "NSE", "marketCap": "large", "riskAppetite": "moderate", "minHorizonYears": 4, "currentPrice": 2940, "peRatio": 24.2, "dividendYield": 0.4, "beta": 0.95, "history": [11.2, 2.5, 4.8, 28.6, 16.3] },
+    { "id": "eq-hdfcbank", "symbol": "HDFCBANK", "name": "HDFC Bank", "sector": "Banking", "exchange": "NSE", "marketCap": "large", "riskAppetite": "moderate", "minHorizonYears": 4, "currentPrice": 1710, "peRatio": 19.8, "dividendYield": 1.1, "beta": 0.88, "history": [9.4, 5.1, -2.3, 18.7, 21.4] },
+    { "id": "eq-icicibank", "symbol": "ICICIBANK", "name": "ICICI Bank", "sector": "Banking", "exchange": "NSE", "marketCap": "large", "riskAppetite": "moderate", "minHorizonYears": 4, "currentPrice": 1285, "peRatio": 20.5, "dividendYield": 0.9, "beta": 0.92, "history": [15.2, 8.4, 6.1, 24.3, 19.8] },
+    { "id": "eq-hul", "symbol": "HINDUNILVR", "name": "Hindustan Unilever", "sector": "FMCG", "exchange": "NSE", "marketCap": "large", "riskAppetite": "conservative", "minHorizonYears": 3, "currentPrice": 2480, "peRatio": 52.3, "dividendYield": 1.8, "beta": 0.45, "history": [6.8, 4.2, -3.5, 8.9, 5.6] },
+    { "id": "eq-itc", "symbol": "ITC", "name": "ITC", "sector": "FMCG", "exchange": "NSE", "marketCap": "large", "riskAppetite": "conservative", "minHorizonYears": 3, "currentPrice": 465, "peRatio": 23.7, "dividendYield": 3.2, "beta": 0.52, "history": [42.1, 28.3, 5.2, -6.4, 8.1] },
+    { "id": "eq-lt", "symbol": "LT", "name": "Larsen & Toubro", "sector": "Infrastructure & Engineering", "exchange": "NSE", "marketCap": "large", "riskAppetite": "moderate", "minHorizonYears": 5, "currentPrice": 3620, "peRatio": 32.6, "dividendYield": 0.8, "beta": 1.08, "history": [24.6, 18.2, 12.4, 34.8, 11.5] },
+    { "id": "eq-marutisuzuki", "symbol": "MARUTI", "name": "Maruti Suzuki India", "sector": "Automobile", "exchange": "NSE", "marketCap": "large", "riskAppetite": "moderate", "minHorizonYears": 4, "currentPrice": 11450, "peRatio": 27.9, "dividendYield": 1.0, "beta": 0.98, "history": [-2.1, 14.6, 22.8, 16.2, 9.4] },
+    { "id": "eq-sunpharma", "symbol": "SUNPHARMA", "name": "Sun Pharmaceutical Industries", "sector": "Pharmaceuticals", "exchange": "NSE", "marketCap": "large", "riskAppetite": "moderate", "minHorizonYears": 4, "currentPrice": 1780, "peRatio": 34.1, "dividendYield": 0.7, "beta": 0.65, "history": [8.4, 16.9, 25.3, 20.1, 12.6] },
+    { "id": "eq-persistent", "symbol": "PERSISTENT", "name": "Persistent Systems", "sector": "IT Services", "exchange": "NSE", "marketCap": "mid", "riskAppetite": "aggressive", "minHorizonYears": 5, "currentPrice": 5680, "peRatio": 42.8, "dividendYield": 0.5, "beta": 1.15, "history": [65.2, -5.4, 48.9, 38.6, 14.2] },
+    { "id": "eq-coforge", "symbol": "COFORGE", "name": "Coforge", "sector": "IT Services", "exchange": "NSE", "marketCap": "mid", "riskAppetite": "aggressive", "minHorizonYears": 5, "currentPrice": 8420, "peRatio": 38.5, "dividendYield": 0.6, "beta": 1.12, "history": [28.4, 12.1, -18.6, 45.2, 22.8] },
+    { "id": "eq-voltas", "symbol": "VOLTAS", "name": "Voltas", "sector": "Consumer Durables", "exchange": "NSE", "marketCap": "mid", "riskAppetite": "aggressive", "minHorizonYears": 5, "currentPrice": 1520, "peRatio": 48.2, "dividendYield": 0.6, "beta": 1.22, "history": [-8.6, 12.4, 32.1, 26.8, 18.4] },
+    { "id": "eq-federalbank", "symbol": "FEDERALBNK", "name": "Federal Bank", "sector": "Banking", "exchange": "NSE", "marketCap": "mid", "riskAppetite": "aggressive", "minHorizonYears": 5, "currentPrice": 215, "peRatio": 11.4, "dividendYield": 1.3, "beta": 1.05, "history": [18.9, 22.4, 15.6, 28.9, 24.1] },
+    { "id": "eq-cartrade", "symbol": "CARTRADE", "name": "CarTrade Tech", "sector": "Internet & E-commerce", "exchange": "NSE", "marketCap": "small", "riskAppetite": "aggressive", "minHorizonYears": 6, "currentPrice": 685, "peRatio": 65.4, "dividendYield": 0.0, "beta": 1.48, "history": [-32.4, -18.2, 24.6, 42.8, -12.5] },
+    { "id": "eq-kaveriseed", "symbol": "KAVERISEED", "name": "Kaveri Seed Company", "sector": "Agriculture", "exchange": "NSE", "marketCap": "small", "riskAppetite": "aggressive", "minHorizonYears": 6, "currentPrice": 895, "peRatio": 22.6, "dividendYield": 1.9, "beta": 0.85, "history": [15.4, -22.6, 8.9, 35.2, 28.6] }
+  ]
+}

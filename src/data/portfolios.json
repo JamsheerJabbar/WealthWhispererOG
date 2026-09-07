@@ -1,0 +1,83 @@
+{
+  "_meta": {
+    "description": "Mock portfolio overviews returned by a simulated import API. Synthetic data.",
+    "currency": "INR",
+    "fields": {
+      "investedValue": "total amount invested (cost basis)",
+      "currentValue": "current market value",
+      "xirrPct": "annualised return accounting for cashflow dates",
+      "assetAllocation": "percent split across equity/debt/gold/cash, sums to 100",
+      "holdings": "scheme/stock-level positions; cap categorises equity holdings"
+    },
+    "holdingTypeReference": "holdingType is 'fund' (holding.fundId maps to funds.json) or 'stock' (holding.symbol maps to stocks.json) — both count toward assetAllocation.equity; the split between them is what the allocation agent (server/allocation_agent.py) reasons over"
+  },
+  "portfolios": [
+    {
+      "portfolioId": "pf-001",
+      "label": "Equity-heavy, mostly direct stocks, no debt cushion",
+      "investedValue": 82000,
+      "currentValue": 93500,
+      "xirrPct": 15.4,
+      "assetAllocation": { "equity": 78, "debt": 22, "gold": 0, "cash": 0 },
+      "holdings": [
+        { "holdingType": "stock", "symbol": "PERSISTENT", "name": "Persistent Systems", "assetClass": "equity", "cap": "mid", "invested": 30000, "current": 42000, "units": 5.6 },
+        { "holdingType": "stock", "symbol": "CARTRADE", "name": "CarTrade Tech", "assetClass": "equity", "cap": "small", "invested": 20000, "current": 17000, "units": 24.8 },
+        { "holdingType": "fund", "fundId": "eq-hdfc-top100", "name": "HDFC Top 100 Fund", "assetClass": "equity", "cap": "large", "invested": 12000, "current": 14000, "units": 200.0 },
+        { "holdingType": "fund", "fundId": "dt-hdfc-shortdur", "name": "HDFC Short Term Debt Fund", "assetClass": "debt", "cap": null, "invested": 20000, "current": 20500, "units": 500.0 }
+      ]
+    },
+    {
+      "portfolioId": "pf-002",
+      "label": "Balanced, close to a moderate target",
+      "investedValue": 240000,
+      "currentValue": 268000,
+      "xirrPct": 11.2,
+      "assetAllocation": { "equity": 56, "debt": 34, "gold": 10, "cash": 0 },
+      "holdings": [
+        { "holdingType": "fund", "fundId": "eq-axis-bluechip", "name": "Axis Bluechip Fund", "assetClass": "equity", "cap": "large", "invested": 90000, "current": 100000, "units": 1400.0 },
+        { "holdingType": "fund", "fundId": "eq-hdfc-midcap", "name": "HDFC Mid-Cap Opportunities Fund", "assetClass": "equity", "cap": "mid", "invested": 45000, "current": 50000, "units": 520.0 },
+        { "holdingType": "fund", "fundId": "dt-icici-corpbond", "name": "ICICI Prudential Corporate Bond Fund", "assetClass": "debt", "cap": null, "invested": 82000, "current": 91000, "units": 3100.0 },
+        { "holdingType": "fund", "fundId": "gd-nippon-goldbees", "name": "Nippon India Gold ETF", "assetClass": "gold", "cap": null, "invested": 23000, "current": 27000, "units": 480.0 }
+      ]
+    },
+    {
+      "portfolioId": "pf-003",
+      "label": "Debt-heavy, under-exposed to equity",
+      "investedValue": 150000,
+      "currentValue": 159000,
+      "xirrPct": 6.9,
+      "assetAllocation": { "equity": 20, "debt": 72, "gold": 8, "cash": 0 },
+      "holdings": [
+        { "holdingType": "fund", "fundId": "eq-hdfc-top100", "name": "HDFC Top 100 Fund", "assetClass": "equity", "cap": "large", "invested": 30000, "current": 32000, "units": 400.0 },
+        { "holdingType": "fund", "fundId": "dt-icici-corpbond", "name": "ICICI Prudential Corporate Bond Fund", "assetClass": "debt", "cap": null, "invested": 78000, "current": 82000, "units": 2800.0 },
+        { "holdingType": "fund", "fundId": "dt-icici-liquid", "name": "ICICI Prudential Liquid Fund", "assetClass": "debt", "cap": null, "invested": 30000, "current": 32000, "units": 300.0 },
+        { "holdingType": "fund", "fundId": "gd-sbi-goldfof", "name": "SBI Gold Fund (FoF)", "assetClass": "gold", "cap": null, "invested": 12000, "current": 13000, "units": 900.0 }
+      ]
+    },
+    {
+      "portfolioId": "pf-004",
+      "label": "Single-fund concentration, one holding at a loss",
+      "investedValue": 60000,
+      "currentValue": 58000,
+      "xirrPct": -2.1,
+      "assetAllocation": { "equity": 100, "debt": 0, "gold": 0, "cash": 0 },
+      "holdings": [
+        { "holdingType": "fund", "fundId": "eq-sbi-elss", "name": "SBI Long Term Equity Fund (ELSS)", "assetClass": "equity", "cap": "multi", "invested": 60000, "current": 58000, "units": 700.0 }
+      ]
+    },
+    {
+      "portfolioId": "pf-005",
+      "label": "Diversified across all three classes, mild equity tilt, mix of funds and stocks",
+      "investedValue": 500000,
+      "currentValue": 587000,
+      "xirrPct": 12.6,
+      "assetAllocation": { "equity": 62, "debt": 28, "gold": 10, "cash": 0 },
+      "holdings": [
+        { "holdingType": "fund", "fundId": "eq-axis-bluechip", "name": "Axis Bluechip Fund", "assetClass": "equity", "cap": "large", "invested": 150000, "current": 178000, "units": 2500.0 },
+        { "holdingType": "stock", "symbol": "VOLTAS", "name": "Voltas", "assetClass": "equity", "cap": "mid", "invested": 110000, "current": 135000, "units": 89.5 },
+        { "holdingType": "fund", "fundId": "dt-hdfc-shortdur", "name": "HDFC Short Term Debt Fund", "assetClass": "debt", "cap": null, "invested": 140000, "current": 156000, "units": 3800.0 },
+        { "holdingType": "fund", "fundId": "gd-nippon-goldbees", "name": "Nippon India Gold ETF", "assetClass": "gold", "cap": null, "invested": 100000, "current": 118000, "units": 2050.0 }
+      ]
+    }
+  ]
+}

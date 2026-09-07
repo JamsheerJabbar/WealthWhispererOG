@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "description": "Mock vehicle catalog for the feasibility agent's vendor search. Synthetic data — ex-showroom prices are illustrative, not live quotes.",
+    "currency": "INR",
+    "priceUnit": "exShowroomPrice is ex-showroom; on-road price = exShowroomPrice * cityMultiplier[city] (taxes/registration vary by state)",
+    "scale": "1 (cheapest tier) to 8 (most expensive) — used by the agent to step down to a more affordable tier"
+  },
+  "vehicles": [
+    { "id": "veh-01", "make": "Maruti Suzuki", "model": "Alto K10", "category": "hatchback-entry", "scale": 1, "exShowroomPrice": 450000 },
+    { "id": "veh-02", "make": "Renault", "model": "Kwid", "category": "hatchback-entry", "scale": 1, "exShowroomPrice": 480000 },
+    { "id": "veh-03", "make": "Maruti Suzuki", "model": "Swift", "category": "hatchback", "scale": 2, "exShowroomPrice": 650000 },
+    { "id": "veh-04", "make": "Tata", "model": "Tiago", "category": "hatchback", "scale": 2, "exShowroomPrice": 620000 },
+    { "id": "veh-05", "make": "Hyundai", "model": "i20", "category": "hatchback-premium", "scale": 3, "exShowroomPrice": 850000 },
+    { "id": "veh-06", "make": "Maruti Suzuki", "model": "Baleno", "category": "hatchback-premium", "scale": 3, "exShowroomPrice": 820000 },
+    { "id": "veh-07", "make": "Honda", "model": "City", "category": "sedan", "scale": 4, "exShowroomPrice": 1250000 },
+    { "id": "veh-08", "make": "Hyundai", "model": "Verna", "category": "sedan", "scale": 4, "exShowroomPrice": 1150000 },
+    { "id": "veh-09", "make": "Tata", "model": "Nexon", "category": "compact-suv", "scale": 4, "exShowroomPrice": 950000 },
+    { "id": "veh-10", "make": "Maruti Suzuki", "model": "Brezza", "category": "compact-suv", "scale": 4, "exShowroomPrice": 990000 },
+    { "id": "veh-11", "make": "Hyundai", "model": "Creta", "category": "mid-suv", "scale": 5, "exShowroomPrice": 1650000 },
+    { "id": "veh-12", "make": "Kia", "model": "Seltos", "category": "mid-suv", "scale": 5, "exShowroomPrice": 1600000 },
+    { "id": "veh-13", "make": "Toyota", "model": "Fortuner", "category": "premium-suv", "scale": 6, "exShowroomPrice": 3800000 },
+    { "id": "veh-14", "make": "Ford", "model": "Endeavour", "category": "premium-suv", "scale": 6, "exShowroomPrice": 3600000 },
+    { "id": "veh-15", "make": "BMW", "model": "3 Series", "category": "luxury-sedan", "scale": 7, "exShowroomPrice": 5600000 },
+    { "id": "veh-16", "make": "Mercedes-Benz", "model": "C-Class", "category": "luxury-sedan", "scale": 7, "exShowroomPrice": 6000000 },
+    { "id": "veh-17", "make": "BMW", "model": "X5", "category": "luxury-suv", "scale": 8, "exShowroomPrice": 9500000 },
+    { "id": "veh-18", "make": "Mercedes-Benz", "model": "GLE", "category": "luxury-suv", "scale": 8, "exShowroomPrice": 10500000 }
+  ],
+  "cityMultiplier": {
+    "Mumbai": 1.12,
+    "Delhi": 1.05,
+    "Bangalore": 1.09,
+    "Pune": 1.08,
+    "Chennai": 1.07,
+    "Hyderabad": 1.06,
+    "Other": 1.06
+  }
+}

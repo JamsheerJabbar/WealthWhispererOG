@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "description": "Mock property pricing for the feasibility agent's vendor search. Synthetic data — a per-sqft rate by city, applied to a typical size per unit type. Not live listings.",
+    "currency": "INR",
+    "formula": "price = pricePerSqft[city] * typicalSizeSqft[type]",
+    "scale": "1 (smallest/cheapest) to 4 (largest/most expensive) on propertyTypes — used by the agent to step down to a smaller unit"
+  },
+  "cities": [
+    { "city": "Mumbai", "pricePerSqft": 22000 },
+    { "city": "Delhi NCR", "pricePerSqft": 12000 },
+    { "city": "Bangalore", "pricePerSqft": 9500 },
+    { "city": "Pune", "pricePerSqft": 8500 },
+    { "city": "Chennai", "pricePerSqft": 7800 },
+    { "city": "Hyderabad", "pricePerSqft": 7500 },
+    { "city": "Other", "pricePerSqft": 4500 }
+  ],
+  "propertyTypes": [
+    { "type": "1BHK", "typicalSizeSqft": 600, "scale": 1 },
+    { "type": "2BHK", "typicalSizeSqft": 950, "scale": 2 },
+    { "type": "3BHK", "typicalSizeSqft": 1350, "scale": 3 },
+    { "type": "4BHK / Villa", "typicalSizeSqft": 2200, "scale": 4 }
+  ]
+}
