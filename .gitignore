@@ -35,3 +35,10 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Offline wealth slice
+offline-wealth/backend/.venv/
+offline-wealth/backend/data/
+offline-wealth/frontend/node_modules/
+offline-wealth/frontend/dist/
+

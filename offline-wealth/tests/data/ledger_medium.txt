@@ -1,0 +1,93 @@
+# seeded ledger persona=family seed=2 days=60
+
+2026-10-12 -706.33 petrol pump
+2026-10-13 -121.84 coffee cafe
+2026-10-13 -211.89 swiggy dinner
+2026-10-13 -2360.52 electricity bill
+2026-10-15 -1712.36 electricity bill
+2026-10-16 -344.60 uber ride
+2026-10-16 -928.80 petrol pump
+2026-10-18 -2100.90 petrol pump
+2026-10-18 -231.41 netflix
+2026-10-19 -215.04 pharmacy
+2026-10-19 -1336.40 gym membership
+2026-10-20 -1223.09 electricity bill
+2026-10-20 -385.79 netflix
+2026-10-20 -766.75 swiggy dinner
+2026-10-21 -4162.82 groceries lulu
+2026-10-21 -1703.91 gym membership
+2026-10-22 -1131.71 electricity bill
+2026-10-22 -3114.89 amazon order
+2026-10-23 -123.56 coffee cafe
+2026-10-23 -1019.31 petrol pump
+2026-10-23 -1099.98 groceries lulu
+2026-10-24 -1537.74 petrol pump
+2026-10-25 -269.24 coffee cafe
+2026-10-25 -399.13 uber ride
+2026-10-26 -447.68 swiggy dinner
+2026-10-27 -154.60 coffee cafe
+2026-10-28 -3810.63 amazon order
+2026-10-28 -625.82 pharmacy
+2026-10-29 -225.73 pharmacy
+2026-10-31 -287.74 netflix
+2026-10-31 -1614.43 gym membership
+2026-11-01 +120000.00 salary #income
+2026-11-02 -35000.00 rent apartment #housing
+2026-11-03 -173.10 uber ride
+2026-11-03 -958.40 groceries lulu
+2026-11-05 -163.64 pharmacy
+2026-11-05 -1143.35 petrol pump
+2026-11-06 -4348.45 amazon order
+2026-11-07 -376.05 swiggy dinner
+2026-11-07 -596.04 netflix
+2026-11-08 -160.02 uber ride
+2026-11-09 -579.82 pharmacy
+2026-11-10 -2482.71 groceries lulu
+2026-11-10 -737.81 pharmacy
+2026-11-11 -1642.91 petrol pump
+2026-11-11 -345.07 coffee cafe
+2026-11-12 -205.81 netflix
+2026-11-12 -1004.50 groceries lulu
+2026-11-12 -270.57 uber ride
+2026-11-13 -1039.89 gym membership
+2026-11-14 -1248.06 gym membership
+2026-11-17 -3362.58 amazon order
+2026-11-17 -387.88 netflix
+2026-11-18 -190.87 coffee cafe
+2026-11-20 -2384.46 amazon order
+2026-11-21 -4205.92 amazon order
+2026-11-21 -130.68 coffee cafe
+2026-11-23 -984.78 petrol pump
+2026-11-23 -535.16 netflix
+2026-11-24 -783.40 petrol pump
+2026-11-24 -4096.79 groceries lulu
+2026-11-24 -574.01 pharmacy
+2026-11-25 -2628.87 groceries lulu
+2026-11-25 -458.06 swiggy dinner
+2026-11-25 -1898.76 gym membership
+2026-11-26 -372.15 pharmacy
+2026-11-27 -761.12 pharmacy
+2026-11-27 -1165.90 electricity bill
+2026-11-27 -1177.06 petrol pump
+2026-11-28 -100.08 coffee cafe
+2026-11-29 -171.27 netflix
+2026-11-30 -1834.38 petrol pump
+2026-12-01 +120000.00 salary #income
+2026-12-02 -35000.00 rent apartment #housing
+2026-12-02 -233.69 coffee cafe
+2026-12-03 -1327.14 amazon order
+2026-12-03 -1581.42 groceries lulu
+2026-12-03 -84.20 uber ride
+2026-12-04 -437.47 swiggy dinner
+2026-12-04 -4426.03 amazon order
+2026-12-05 -4051.22 groceries lulu
+2026-12-05 -229.95 netflix
+2026-12-06 -763.82 pharmacy
+2026-12-06 -2115.08 electricity bill
+2026-12-07 -1547.39 electricity bill
+2026-12-07 -220.51 swiggy dinner
+2026-12-07 -1111.92 gym membership
+2026-12-08 -1773.11 gym membership
+2026-12-08 -2141.51 groceries lulu
+2026-12-10 -770.67 pharmacy
+2026-12-10 -775.92 swiggy dinner
