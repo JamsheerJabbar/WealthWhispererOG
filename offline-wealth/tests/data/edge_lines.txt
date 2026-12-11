@@ -1,0 +1,16 @@
+
+   
+# comment only
+// slash comment
+; semicolon
+-- dash comment
+0 zero amount
++0 also zero
+2026-13-40 -10 bad date
+-45.999 too many decimals maybe still parse? wait amount regex allows 1-2
+abc
+#food
+2026-12-10
+2026-12-10 +100
++250.5 interest credit
+-1 tip

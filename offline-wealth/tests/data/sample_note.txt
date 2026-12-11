@@ -1,0 +1,10 @@
+2026-12-10 +5000 salary
+2026-12-10 -45.50 groceries lulu
+2026-12-09 -12.5 coffee #food
+// ignored
+2026-12-08 1200 rent apartment
+# trailing comment with space
+
+bogus line without amount
+2026-12-01 +75000 salary #income
+2026-11-15 -18000 rent #housing
