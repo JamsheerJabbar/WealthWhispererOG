@@ -25,7 +25,7 @@ Recompute is roughly linear in note size for this range. At ~250 lines it stays 
 
 - Measured publish to 50 in-process subscribers with a ~2.3 KB payload: ~0.10 ms average — not a bottleneck locally.
 - Queues are bounded (32); on overflow the hub drops the oldest event for that subscriber. Fast typers with slow clients can skip intermediate snapshots (latest-wins is acceptable for this UI).
-- Snapshot events embed the full payload (including all transactions). Fan-out cost and browser parse time will grow with ledger size more than subscriber count.
+- Snapshot events include the full payload (including all transactions). Fan-out cost and browser parse time will grow with ledger size more than subscriber count.
 
 ## Parser edge cases observed
 
@@ -33,7 +33,7 @@ Recompute is roughly linear in note size for this range. At ~250 lines it stays 
 - Amount regex allows at most 2 decimal places (`45.999` fails as invalid amount).
 - Invalid calendar dates (`2026-13-40`) are rejected after ISO parse.
 - A lone `#tag` is an error (missing amount), while `# comment` (hash + space) is skipped — easy to confuse.
-- Merchant is a heuristic (last description token); multi-word merchants are not modeled.
+- Merchant is taken as the last description token; multi-word merchants are not supported.
 
 ## Frontend
 

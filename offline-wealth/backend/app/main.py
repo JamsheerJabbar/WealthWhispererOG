@@ -13,7 +13,7 @@ from fastapi.responses import JSONResponse, StreamingResponse
 from pydantic import BaseModel, Field
 
 from .aggregate import drill_down, filter_transactions
-from .categorizer import RuleCategorizer, RuleLLMPort
+from .categorizer import RuleCategorizer
 from .config import Settings, settings as default_settings
 from .events import EventHub, hub as default_hub
 from .parser import parse_note
@@ -27,7 +27,6 @@ _settings: Settings = default_settings
 _clock: ClockPort = SystemClock()
 _store: SqliteNoteStore | None = None
 _categorizer: RuleCategorizer = RuleCategorizer()
-_llm: RuleLLMPort = RuleLLMPort(_categorizer)
 _worker: SnapshotWorker | None = None
 _hub: EventHub = default_hub
 _auto_start_worker: bool = True
@@ -59,14 +58,13 @@ def configure_app(
     start_worker: bool = True,
 ) -> None:
     """Rebind process-level deps (used by tests)."""
-    global _settings, _clock, _store, _categorizer, _llm, _worker, _hub
+    global _settings, _clock, _store, _categorizer, _worker, _hub
     if settings is not None:
         _settings = settings
     if clock is not None:
         _clock = clock
     if categorizer is not None:
         _categorizer = categorizer
-        _llm = RuleLLMPort(_categorizer)
     if hub is not None:
         _hub = hub
     global _auto_start_worker
@@ -267,23 +265,24 @@ def parse_endpoint(body: ParseRequest) -> dict[str, Any]:
 
 @app.post("/api/categorize")
 def categorize_endpoint(body: CategorizeRequest) -> dict[str, Any]:
-    # Prefer LLMPort seam so later policies can plug in
-    decision = _llm.decide(
-        "categorizer",
-        {
-            "description": body.description,
-            "merchant": body.merchant,
-            "explicit_tag": body.explicit_tag,
-        },
+    result = _categorizer.categorize(
+        body.description,
+        merchant=body.merchant,
+        explicit_tag=body.explicit_tag,
     )
-    return decision
+    return {
+        "category": result.category,
+        "confidence": result.confidence,
+        "source": result.source,
+        "reason": result.reason,
+    }
 
 
 @app.get("/api/categories")
 def list_categories() -> dict[str, Any]:
     return {
         "overrides": _categorizer.list_overrides(),
-        "merchant_memory": dict(_categorizer.merchant_memory),
+        "merchant_overrides": _categorizer.list_merchant_overrides(),
         "default_keyword_count": len(_categorizer.keywords),
     }
 

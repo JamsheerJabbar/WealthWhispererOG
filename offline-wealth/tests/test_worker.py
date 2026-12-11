@@ -34,18 +34,12 @@ def test_recompute_seeded_ledgers(worker: SnapshotWorker, store, fixtures_dir: P
     assert snap["last_30_day_spend"] >= 0
 
 
-def test_merchant_memory_persists_across_recompute(worker: SnapshotWorker, store, categorizer):
+def test_merchant_override_persists_across_recompute(worker: SnapshotWorker, store, categorizer):
     store.put_note("default", "2026-12-10 -10 weirdshop xyz\n")
-    # force remember via override then recompute again without tag
+    # save override, recompute, clear keyword override; merchant table should remain
     categorizer.set_override("xyz", "shopping")
     worker.recompute_now()
     categorizer.clear_override("xyz")
-    # memory should still classify xyz merchant after state restore... actually clear_override
-    # doesn't clear memory; recompute reloads state from meta which has merchant memory
     store.put_note("default", "2026-12-10 -11 odd xyz\n")
     snap = worker.recompute_now()["snapshot"]
-    # After first recompute with override, merchant xyz remembered as shopping
-    cats = {t["description"]: t["category"] for t in snap["transactions"]}
-    assert cats.get("odd xyz") == "shopping" or cats.get("odd") == "shopping" or any(
-        t["category"] == "shopping" for t in snap["transactions"]
-    )
+    assert any(t["category"] == "shopping" for t in snap["transactions"])

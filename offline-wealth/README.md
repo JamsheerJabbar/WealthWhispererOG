@@ -1,6 +1,6 @@
 # Offline Wealth
 
-First slice of an offline, LLM-free, internet-free MyWealth variant: a notepad ledger, SQLite-backed worker, and interactive dashboard. No Anthropic, no embeddings, no network at runtime.
+First slice of an offline, internet-free MyWealth variant: a notepad ledger, SQLite-backed worker, and interactive dashboard. Runs fully locally with no network at runtime.
 
 Lives under `offline-wealth/` so the original WealthWhispererOG app is untouched.
 
@@ -8,7 +8,7 @@ Lives under `offline-wealth/` so the original WealthWhispererOG app is untouched
 
 - **Frontend:** React 19 + Vite + Recharts (port `5174`)
 - **Backend:** FastAPI + SQLite + SSE worker (port `8000`)
-- **Intelligence seam:** `LLMPort` / `CategorizerPort` with deterministic `RuleCategorizer`
+- **Categorizer:** `Categorizer` interface with `RuleCategorizer` (keyword / regex tables, user overrides, saved merchant overrides)
 
 ## Quick start
 

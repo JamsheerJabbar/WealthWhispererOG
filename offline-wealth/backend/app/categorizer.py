@@ -1,10 +1,10 @@
 """
-Rule-based categorizer behind CategorizerPort / LLMPort.
+Rule-based transaction categorizer (keyword and regex tables).
 
 Priority:
 1. explicit #tag on the line
 2. user override (keyword or merchant, case-insensitive)
-3. merchant memory (last assigned category for that merchant)
+3. saved merchant overrides table
 4. keyword / regex rule tables
 5. uncategorized fallback
 """
@@ -15,7 +15,7 @@ import re
 from dataclasses import dataclass, field
 from typing import Any
 
-from .ports.llm import CategorizerPort, CategoryResult, LLMPort
+from .ports.categorizer import Categorizer, CategoryResult
 
 # Default keyword → category (substring match, case-insensitive)
 DEFAULT_KEYWORDS: list[tuple[str, str]] = [
@@ -77,11 +77,11 @@ DEFAULT_REGEX: list[tuple[str, str]] = [
 
 
 @dataclass
-class RuleCategorizer(CategorizerPort):
+class RuleCategorizer(Categorizer):
     keywords: list[tuple[str, str]] = field(default_factory=lambda: list(DEFAULT_KEYWORDS))
     regex_rules: list[tuple[re.Pattern[str], str]] = field(default_factory=list)
     overrides: dict[str, str] = field(default_factory=dict)
-    merchant_memory: dict[str, str] = field(default_factory=dict)
+    merchant_overrides: dict[str, str] = field(default_factory=dict)
 
     def __post_init__(self) -> None:
         if not self.regex_rules:
@@ -115,13 +115,13 @@ class RuleCategorizer(CategorizerPort):
                     reason=f"user override '{key}' → {cat}",
                 )
 
-        if merch and merch.lower() in self.merchant_memory:
-            cat = self.merchant_memory[merch.lower()]
+        if merch and merch.lower() in self.merchant_overrides:
+            cat = self.merchant_overrides[merch.lower()]
             return CategoryResult(
                 category=cat,
                 confidence=0.85,
-                source="merchant_memory",
-                reason=f"remembered merchant '{merch}'",
+                source="merchant_override",
+                reason=f"saved merchant override '{merch}'",
             )
 
         for kw, cat in self.keywords:
@@ -149,9 +149,9 @@ class RuleCategorizer(CategorizerPort):
             reason="no rule matched",
         )
 
-    def remember_merchant(self, merchant: str, category: str) -> None:
+    def set_merchant_override(self, merchant: str, category: str) -> None:
         if merchant and category:
-            self.merchant_memory[merchant.lower()] = category
+            self.merchant_overrides[merchant.lower()] = category
 
     def set_override(self, key: str, category: str) -> None:
         self.overrides[key.lower()] = category
@@ -162,37 +162,16 @@ class RuleCategorizer(CategorizerPort):
     def list_overrides(self) -> dict[str, str]:
         return dict(self.overrides)
 
+    def list_merchant_overrides(self) -> dict[str, str]:
+        return dict(self.merchant_overrides)
+
     def export_state(self) -> dict[str, Any]:
         return {
             "overrides": dict(self.overrides),
-            "merchant_memory": dict(self.merchant_memory),
+            "merchant_overrides": dict(self.merchant_overrides),
         }
 
     def import_state(self, state: dict[str, Any]) -> None:
         self.overrides = {k.lower(): v for k, v in (state.get("overrides") or {}).items()}
-        self.merchant_memory = {
-            k.lower(): v for k, v in (state.get("merchant_memory") or {}).items()
-        }
-
-
-class RuleLLMPort(LLMPort):
-    """LLMPort adapter that routes categorize observations to RuleCategorizer."""
-
-    def __init__(self, categorizer: RuleCategorizer | None = None) -> None:
-        self.categorizer = categorizer or RuleCategorizer()
-
-    def decide(self, agent_id: str, observation: dict[str, Any]) -> dict[str, Any]:
-        if agent_id in ("categorizer", "transaction_categorizer"):
-            result = self.categorizer.categorize(
-                observation.get("description", ""),
-                merchant=observation.get("merchant"),
-                explicit_tag=observation.get("explicit_tag"),
-            )
-            return {
-                "action": "categorize",
-                "category": result.category,
-                "confidence": result.confidence,
-                "source": result.source,
-                "reason": result.reason,
-            }
-        return {"action": "finalize", "agent_id": agent_id, "result": {}}
+        merchants = state.get("merchant_overrides") or {}
+        self.merchant_overrides = {k.lower(): v for k, v in merchants.items()}

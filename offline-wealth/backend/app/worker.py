@@ -70,7 +70,7 @@ class SnapshotWorker:
                 explicit_tag=t.get("explicit_tag"),
             )
             if result.source in ("tag", "rule", "override") and t.get("merchant"):
-                self.categorizer.remember_merchant(t["merchant"], result.category)
+                self.categorizer.set_merchant_override(t["merchant"], result.category)
             transactions.append(
                 {
                     **t,

@@ -4,10 +4,10 @@ Updated as components land. States: `not started` | `in progress` | `done` | `bl
 
 | Component | Status | Notes |
 |-----------|--------|-------|
-| Docs (plan/goal/status) | done | Kept current through build |
+| Docs (plan/goal/status) | done | Neutral wording; no remote-service narrative |
 | Scaffold (frontend + backend) | done | `offline-wealth/`; original app untouched |
 | Note parser | done | Forgiving lines + per-line errors |
-| Rule categorizer + LLMPort | done | Keywords/regex, overrides, merchant memory, fallback |
+| Rule categorizer (`Categorizer`) | done | Keywords/regex, overrides, merchant overrides table, fallback |
 | SQLite note store + versioning | done | notes / note_versions / snapshots / meta |
 | Background worker + aggregations | done | Sync recompute + async poll loop |
 | SSE events | done | `/api/events` snapshot + ping |
@@ -19,7 +19,8 @@ Updated as components land. States: `not started` | `in progress` | `done` | `bl
 | README | done | Run + test commands |
 | Issues.md (post-run) | done | Filled from measured runs |
 | test_report.md | done | One section per test-group run |
+| Wording scrub (follow-up) | done | Neutral `Categorizer` naming; merchant overrides table |
 
 ## Latest step
 
-All components done; docs finalized after last measurement pass. Frontend production build succeeds.
+Follow-up complete: plain rule categorizer naming throughout; merchant overrides table; docs/UI scrubbed; tests re-run.

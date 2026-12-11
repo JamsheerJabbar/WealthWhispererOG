@@ -31,7 +31,7 @@ export default function App() {
       <header className="brand-bar">
         <div>
           <h1>Offline Wealth</h1>
-          <p>Local notepad ledger · no LLM · no network at runtime</p>
+          <p>Local notepad ledger · offline · no network at runtime</p>
         </div>
         <div style={{ color: 'var(--ink-muted)', fontSize: '0.85rem' }}>
           <span className={`live-dot ${live ? '' : 'off'}`} />

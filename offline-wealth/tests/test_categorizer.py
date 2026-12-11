@@ -1,9 +1,8 @@
-"""Tests for categorizer + LLMPort seam."""
+"""Tests for the rule-based categorizer."""
 
 import pytest
 
-from app.categorizer import RuleCategorizer, RuleLLMPort
-from app.ports.llm import NullLLMPort
+from app.categorizer import RuleCategorizer
 
 
 @pytest.mark.parametrize(
@@ -33,12 +32,12 @@ def test_user_override_beats_keyword():
     assert r.source == "override"
 
 
-def test_merchant_memory():
+def test_merchant_override_table():
     cat = RuleCategorizer()
-    cat.remember_merchant("Acme", "shopping")
+    cat.set_merchant_override("Acme", "shopping")
     r = cat.categorize("odd purchase", merchant="Acme")
     assert r.category == "shopping"
-    assert r.source == "merchant_memory"
+    assert r.source == "merchant_override"
 
 
 def test_clear_override():
@@ -53,31 +52,20 @@ def test_clear_override():
 def test_export_import_state():
     cat = RuleCategorizer()
     cat.set_override("x", "y")
-    cat.remember_merchant("m", "z")
+    cat.set_merchant_override("m", "z")
     state = cat.export_state()
     other = RuleCategorizer()
     other.import_state(state)
     assert other.list_overrides()["x"] == "y"
-    assert other.merchant_memory["m"] == "z"
+    assert other.list_merchant_overrides()["m"] == "z"
 
 
-def test_llm_port_categorize():
-    port = RuleLLMPort()
-    decision = port.decide(
-        "categorizer",
-        {"description": "netflix monthly", "merchant": "netflix"},
-    )
-    assert decision["action"] == "categorize"
-    assert decision["category"] == "subscriptions"
-
-
-def test_llm_port_unknown_agent_finalizes():
-    port = RuleLLMPort()
-    assert port.decide("feasibility", {})["action"] == "finalize"
-
-
-def test_null_llm_port():
-    assert NullLLMPort().decide("x", {})["action"] == "finalize"
+def test_categorize_returns_fields():
+    cat = RuleCategorizer()
+    result = cat.categorize("netflix monthly", merchant="netflix")
+    assert result.category == "subscriptions"
+    assert result.source == "rule"
+    assert result.reason
 
 
 def test_tag_priority_over_override():
